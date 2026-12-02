@@ -2,6 +2,15 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-01: RECORD Audit renamed RECORD Diagnostic (index.html, faq.html, record-framework.html)
+
+**Why:** Renamed so prospects don't confuse it with an SEO or site audit, and so it reads as an addition to a client's existing agency or marketing team rather than a grade of their work. Matches the Drive templates, agreement and tracker.
+
+- "RECORD Audit" is now "RECORD Diagnostic" everywhere it appeared: service card, short version, pricing FAQ, contact form option, framework and FAQ page closers, and structured data.
+- Every "Start with an Audit" button now reads "Start with a Diagnostic"; the service card button reads "Start with a RECORD Diagnostic."
+- "That's where the audit starts" and "a benchmark at the audit" now say Diagnostic.
+- Unchanged on purpose: the structured data service type stays "Public record and AI visibility audit," so search engines and AI still connect the offer to people searching "AI visibility audit." "I audited my own firm first" stays, since it describes what Leeann did.
+
 ## 2026-11-17: Trademark symbols on RECORD Framework and RECORD Scorecard (index.html, record-framework.html, faq.html)
 
 **Why:** Claim RECORD Framework and RECORD Scorecard as LASilver Communications marks while the USPTO filing is prepared. The ™ symbol needs no registration; ® waits until a registration is granted.
