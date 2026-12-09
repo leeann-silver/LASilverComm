@@ -2,6 +2,18 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Shorter homepage (index.html)
+
+**Why:** The homepage ran about 1,700 words and repeated prices, background and the "record" definition several times. Now about 850 words, roughly 30% shorter to scroll.
+
+- Hero trimmed to one paragraph and one line; "On this page" line removed.
+- New "What clients say" strip under the hero with short lines from Kim Harizman and Philip Pelkington. Full testimonials removed from Work with Me.
+- The Short Version and Measurement sections removed. Measurement is now one line under the RECORD Framework; detail stays on the framework and FAQ pages.
+- The Record section cut to two paragraphs; framework explanation and 6/6/1 stats removed.
+- About cut from ten paragraphs to five.
+- Homepage FAQ cut to three questions ("Who founded" removed, method note moved to the full FAQ). FAQ structured data updated to match.
+- Checked with full-page screenshots at 1280 and 390 pixels wide.
+
 ## 2026-12-09: Simpler service cards (index.html)
 
 **Why:** The service cards ran about 280 words. Visitors skim prices and offers, so each card now shows price, one line, three bullets and one closing line.
