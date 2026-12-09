@@ -2,6 +2,14 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Philip Pelkington testimonial (index.html)
+
+**Why:** Second client testimonial, and the first about website and positioning work.
+
+- Philip Pelkington's quote added under Kim Harizman's in the Work with Me section, same style, with a thin rule between them.
+- Quote kept in his words; only spacing and quotation marks tidied. Credit line: "Philip Pelkington, Founder, Philip Pelkington Vocal Studios," with a smaller line naming Natalie Jane, Brianna Mazzola of 3quency and Broadway work.
+- Checked with screenshots at 1280 and 390 pixels wide.
+
 ## 2026-12-09: Homepage footer cleanup (index.html)
 
 **Why:** On mid-width screens the footer squeezed the long wordmark, the eight links and the copyright line into one row, so "L@Silver Communications" ran into "The Record" and link names broke across lines.
