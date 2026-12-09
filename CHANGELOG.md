@@ -2,6 +2,16 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: RECORD layers as a wheel (index.html)
+
+**Why:** Show the six layers as connected parts of one record instead of a list.
+
+- Desktop and tablet: the six layers sit on a ring, R-E-C-O-R-D clockwise from the top, each with a spoke to a center hub reading "Six Layers / One Record." Text stays outside the spokes.
+- Phones: layers stack in order on a connecting line that ends in a "Six Layers / One Record" pill.
+- Same text and screen-reader labels as before.
+- Fixed a stray closing tag from the shorter-homepage edit that pushed the "See examples of each layer" button out of line.
+- Checked with screenshots at 1440, 1024 and 390 pixels wide.
+
 ## 2026-12-09: Short Version back, three rows (index.html)
 
 **Why:** Removing The Short Version dropped the "Not a content shop. Not a GEO agency" line, a core positioning point, from the homepage.

@@ -363,6 +363,35 @@ h2.how em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 .rec-word { font-family: var(--serif); font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 500; color: var(--navy); line-height: 1.15; letter-spacing: -.01em; margin-bottom: .3rem; }
 .rec-desc { font-family: var(--news); font-weight: 300; font-style: italic; font-size: 1.4rem; color: var(--navy-soft); line-height: 1.45; }
 .rec-verb { display: inline-block; margin-left: .6rem; font-family: var(--sans); font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--persimmon); vertical-align: middle; background: transparent; padding: .15rem .5rem; border-radius: 2px; line-height: 1; }
+/* RECORD wheel */
+.rec-wheel { position: relative; width: 760px; height: 800px; margin: 3rem auto 0; }
+.rec-wheel-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rec-wheel-lines .ring { fill: none; stroke: var(--hair); stroke-width: 1.5; stroke-dasharray: 2 6; stroke-linecap: round; }
+.rec-wheel-lines .spokes line { stroke: var(--silver-bright); stroke-width: 1.5; }
+.rec-wheel .rec-row { position: absolute; left: calc(var(--x) - 110px); top: calc(var(--y) - 32px); width: 220px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: .7rem; padding: 0; border: 0; }
+.rec-wheel .rec-row:is(:nth-of-type(1),:nth-of-type(2),:nth-of-type(6)) { flex-direction: column-reverse; top: calc(var(--y) + 32px); transform: translateY(-100%); }
+.rec-wheel .rec-row > div:last-child { background: var(--cream); padding: .2rem .5rem; position: relative; z-index: 1; }
+.rec-wheel .rec-letter { position: relative; z-index: 1; box-shadow: 0 0 0 8px var(--cream); }
+.rec-wheel .rec-word { font-size: 1.5rem; margin-bottom: .15rem; }
+.rec-wheel .rec-verb { display: block; margin: .35rem 0 0; }
+.rec-wheel .rec-desc { font-size: 1.05rem; line-height: 1.4; }
+.rec-hub { position: absolute; left: 290px; top: 310px; width: 180px; height: 180px; border-radius: 50%; border: 1.5px solid var(--persimmon); background: var(--cream-pure); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.rec-hub-k { font-family: var(--sans); font-size: .7rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--slate); max-width: 110px; line-height: 1.5; }
+.rec-hub-t { font-family: var(--serif); font-style: italic; font-size: 1.75rem; color: var(--persimmon); line-height: 1.1; margin-top: .35rem; }
+@media (max-width: 900px) {
+  .rec-wheel { width: auto; height: auto; margin: 1.5rem 0 0; }
+  .rec-wheel-lines { display: none; }
+  .rec-wheel::before { content: ''; position: absolute; left: 23px; top: 24px; bottom: 40px; width: 2px; background: var(--hair); }
+  .rec-wheel .rec-row:is(:nth-of-type(1),:nth-of-type(2),:nth-of-type(6)) { top: auto; transform: none; }
+  .rec-wheel .rec-row > div:last-child { background: none; padding: 0; }
+  .rec-wheel .rec-row { position: relative; left: auto; top: auto; width: auto; display: grid; grid-template-columns: 48px 1fr; gap: 1.25rem; align-items: start; text-align: left; padding: 0 0 1.75rem; }
+  .rec-wheel .rec-letter { box-shadow: 0 0 0 6px var(--cream); }
+  .rec-wheel .rec-word { font-size: 1.4rem; }
+  .rec-wheel .rec-verb { margin-top: .3rem; }
+  .rec-hub { position: relative; left: auto; top: auto; width: auto; height: auto; border-radius: 999px; margin-left: 0; padding: .9rem 1.5rem; flex-direction: row; gap: .75rem; justify-content: flex-start; display: inline-flex; }
+  .rec-hub-k { max-width: none; }
+  .rec-hub-t { margin-top: 0; font-size: 1.4rem; }
+}
 .how-intro { max-width: 880px; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--hair); display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; align-items: center; }
 .how-intro-text { font-family: var(--news); font-weight: 300; font-style: italic; font-size: 1.1rem; color: var(--slate); line-height: 1.7; }
 .how-intro-text p + p { margin-top: 1rem; }
@@ -518,18 +547,19 @@ footer { text-align: center; padding: 2.5rem 1.5rem 2rem; }
 <div class="container">
 <span class="section-label">The RECORD Framework</span>
 <h2 class="how">Six layers. Six behaviors. <em>One record.</em></h2>
-<div class="rec-list">
-<div class="rec-row"><div class="rec-letter" aria-hidden="true">R</div><div><div class="rec-word">Record<span class="sr-only">:</span> <span class="rec-verb">what you publish</span></div><p class="rec-desc">Build the body of work.</p></div></div>
-<div class="rec-row"><div class="rec-letter" aria-hidden="true">E</div><div><div class="rec-word">Expertise<span class="sr-only">:</span> <span class="rec-verb">what you think</span></div><p class="rec-desc">Have something worth citing.</p></div></div>
-<div class="rec-row"><div class="rec-letter" aria-hidden="true">C</div><div><div class="rec-word">Corroboration<span class="sr-only">:</span> <span class="rec-verb">what others confirm</span></div><p class="rec-desc">Let others prove it.</p></div></div>
-<div class="rec-row"><div class="rec-letter" aria-hidden="true">O</div><div><div class="rec-word">Owned<span class="sr-only">:</span> <span class="rec-verb">what you own</span></div><p class="rec-desc">Give people a source to reference.</p></div></div>
-<div class="rec-row"><div class="rec-letter" aria-hidden="true">R</div><div><div class="rec-word">Recognition<span class="sr-only">:</span> <span class="rec-verb">what you earn</span></div><p class="rec-desc">Earn recognition beyond your own channels.</p></div></div>
-<div class="rec-row"><div class="rec-letter" aria-hidden="true">D</div><div><div class="rec-word">Documentation<span class="sr-only">:</span> <span class="rec-verb">how you structure it</span></div><p class="rec-desc">Make the evidence clear and findable.</p></div></div>
+<div class="rec-wheel">
+<svg class="rec-wheel-lines" viewBox="0 0 760 800" aria-hidden="true" focusable="false"><circle cx="380" cy="400" r="270" class="ring"/><g class="spokes"><line x1="380" y1="304" x2="380" y2="168"/><line x1="463" y1="352" x2="581" y2="284"/><line x1="463" y1="448" x2="581" y2="516"/><line x1="380" y1="496" x2="380" y2="632"/><line x1="297" y1="448" x2="179" y2="516"/><line x1="297" y1="352" x2="179" y2="284"/></g></svg>
+<div class="rec-row" style="--x:380px;--y:130px"><div class="rec-letter" aria-hidden="true">R</div><div><div class="rec-word">Record<span class="sr-only">:</span> <span class="rec-verb">what you publish</span></div><p class="rec-desc">Build the body of work.</p></div></div>
+<div class="rec-row" style="--x:614px;--y:265px"><div class="rec-letter" aria-hidden="true">E</div><div><div class="rec-word">Expertise<span class="sr-only">:</span> <span class="rec-verb">what you think</span></div><p class="rec-desc">Have something worth citing.</p></div></div>
+<div class="rec-row" style="--x:614px;--y:535px"><div class="rec-letter" aria-hidden="true">C</div><div><div class="rec-word">Corroboration<span class="sr-only">:</span> <span class="rec-verb">what others confirm</span></div><p class="rec-desc">Let others prove it.</p></div></div>
+<div class="rec-row" style="--x:380px;--y:670px"><div class="rec-letter" aria-hidden="true">O</div><div><div class="rec-word">Owned<span class="sr-only">:</span> <span class="rec-verb">what you own</span></div><p class="rec-desc">Give people a source to reference.</p></div></div>
+<div class="rec-row" style="--x:146px;--y:535px"><div class="rec-letter" aria-hidden="true">R</div><div><div class="rec-word">Recognition<span class="sr-only">:</span> <span class="rec-verb">what you earn</span></div><p class="rec-desc">Earn recognition beyond your own channels.</p></div></div>
+<div class="rec-row" style="--x:146px;--y:265px"><div class="rec-letter" aria-hidden="true">D</div><div><div class="rec-word">Documentation<span class="sr-only">:</span> <span class="rec-verb">how you structure it</span></div><p class="rec-desc">Make the evidence clear and findable.</p></div></div>
+<div class="rec-hub"><span class="rec-hub-k">Six Layers</span><span class="rec-hub-t">One Record</span></div>
 </div>
 <div class="how-intro">
 <div class="how-intro-text">
 <p>Every engagement runs on the RECORD Scorecard&trade;: whether AI tools cite you, whether they describe you correctly and what people do after they find you. Re-measured every quarter, so you see exactly what moved.</p>
-</div>
 </div>
 </div>
 <a href="record-framework.html" class="framework-explore">See examples of each layer</a>
