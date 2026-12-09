@@ -2,6 +2,15 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Simpler service cards (index.html)
+
+**Why:** The service cards ran about 280 words. Visitors skim prices and offers, so each card now shows price, one line, three bullets and one closing line.
+
+- Intro under "Two ways to work" now reads "Start by finding out where you stand. Then we build."
+- Subtitles and the long deliverable list removed. Prices and terms unchanged.
+- Line under the cards now reads "Need something bigger? Let's talk."
+- Checked with screenshots at 1280 and 390 pixels wide.
+
 ## 2026-12-09: Philip Pelkington testimonial (index.html)
 
 **Why:** Second client testimonial, and the first about website and positioning work.
