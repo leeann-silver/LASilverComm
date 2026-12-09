@@ -2,6 +2,15 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: The Record section redesigned (index.html)
+
+**Why:** The headline stacked into a tall narrow column next to two short paragraphs, leaving a large empty navy area.
+
+- Headline now runs full width, one sentence per line on desktop.
+- Below a thin rule: the evidence paragraph on the left and "That evidence is your record. My job is to build it." as a larger italic close on the right. Stacks on phones.
+- Straight apostrophe in "didn't" replaced with a curly one.
+- Checked with screenshots at 1440, 1024 and 390 pixels wide.
+
 ## 2026-12-09: Tighter, even spacing between sections (index.html)
 
 **Why:** Homepage sections had about 135px above and below each (about 270px gaps), far more than the framework and FAQ pages, and three sections used their own different spacing.
