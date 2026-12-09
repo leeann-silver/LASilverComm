@@ -2,6 +2,12 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Short Version back, three rows (index.html)
+
+**Why:** Removing The Short Version dropped the "Not a content shop. Not a GEO agency" line, a core positioning point, from the homepage.
+
+- "What this is, in plain terms" restored under the hero with three rows: What it is, Who it's for, Where it starts. The other four rows stay out, since the page covers them elsewhere.
+
 ## 2026-12-09: Shorter homepage (index.html)
 
 **Why:** The homepage ran about 1,700 words and repeated prices, background and the "record" definition several times. Now about 850 words, roughly 30% shorter to scroll.
