@@ -2,6 +2,16 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Tighter, even spacing between sections (index.html)
+
+**Why:** Homepage sections had about 135px above and below each (about 270px gaps), far more than the framework and FAQ pages, and three sections used their own different spacing.
+
+- Every homepage section now uses the same spacing: 5rem above and below on desktop, 3.5rem on phones, in line with the other pages. Hero top space trimmed to match.
+- Space under section labels and the services intro trimmed slightly.
+- Fixed: on phones, The Short Version, client quotes and FAQ text ran to the screen edges; they now have the same side margins as everything else.
+- Phones: the top-bar button now reads "Start here" so it fits on one line (full "Start with a Diagnostic" on wider screens).
+- Checked full-page screenshots at 1440 and 390 pixels wide, plus the top bar at 360.
+
 ## 2026-12-09: Slightly larger text (index.html, faq.html, record-framework.html)
 
 **Why:** Text read small across the site.
