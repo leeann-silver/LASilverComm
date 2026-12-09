@@ -427,14 +427,19 @@ h2.cta em { font-style: italic; font-weight: 400; color: var(--persimmon-bright)
 .cta-submit { display: block; width: 100%; max-width: 460px; margin: 0 auto 1.25rem; padding: 1rem; background: var(--persimmon); color: var(--cream-pure); border: none; font-family: var(--sans); font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; transition: background .2s; }
 .cta-submit:hover { background: var(--persimmon-bright); }
 .cta-note { font-size: .72rem; color: rgba(185,194,205,.65); }
-footer { background: var(--navy); border-top: 1px solid rgba(185,194,205,.16); padding: 2.25rem 4rem; display: flex; justify-content: space-between; align-items: center; }
-.footer-logo .wm { font-size: 1.5rem; color: var(--cream-pure); }
+footer { background: var(--navy); border-top: 1px solid rgba(185,194,205,.16); padding: 3rem 4rem 2rem; }
+.footer-top { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; }
+.footer-logo { display: flex; align-items: center; gap: .75rem; text-decoration: none; flex: none; }
+.footer-chip { background: rgba(250,251,252,.06); }
+.footer-mark { display: flex; flex-direction: column; line-height: 1; }
+.footer-logo .wm { font-size: 1.4rem; color: var(--cream-pure); }
 .footer-logo .wm .at { color: var(--persimmon-bright); }
-.footer-logo { text-decoration: none; }
-.footer-links { display: flex; gap: 2rem; list-style: none; }
+.footer-comms { font-family: var(--sans); font-size: .56rem; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--silver); margin-top: 5px; padding-left: .06em; }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1rem 2rem; list-style: none; margin: 0; padding: 0; }
+.footer-links a { white-space: nowrap; }
 .footer-links a { font-size: .7rem; letter-spacing: .12em; font-weight: 600; text-transform: uppercase; color: var(--silver); text-decoration: none; transition: color .2s; }
 .footer-links a:hover { color: var(--persimmon-bright); }
-.footer-copy { font-size: .7rem; letter-spacing: .04em; color: rgba(185,194,205,.65); }
+.footer-copy { font-size: .7rem; letter-spacing: .04em; line-height: 1.7; color: rgba(185,194,205,.65); margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(185,194,205,.16); }
 @media (max-width: 900px) {
 nav { padding: 1.1rem 1.5rem; }
 .nav-links { display: none; }
@@ -447,7 +452,8 @@ section { padding: 5rem 1.5rem; }
 .rec-letter { width: 48px; height: 48px; font-size: 1.6rem; }
 .how-intro { grid-template-columns: 1fr; gap: 2rem; }
 .rec-stats { justify-content: flex-start; }
-footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 1.5rem; }
+footer { text-align: center; padding: 2.5rem 1.5rem 2rem; }
+.footer-top { flex-direction: column; gap: 1.75rem; }
 .footer-links { justify-content: center; }
 }
 </style>
@@ -657,7 +663,8 @@ footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 
 </div>
 </section>
 <footer>
-<a href="#" class="footer-logo" aria-label="LASilver Communications, home"><span class="wm"><span class="lg" data-t="L"></span><span class="at lg" data-t="@"></span><span class="lg" data-t="Silver Communications"></span></span></a>
+<div class="footer-top">
+<a href="#" class="footer-logo" aria-label="LASilver Communications, home"><span class="nav-chip footer-chip" aria-hidden="true"><span class="las"><span class="lg" data-t="L"></span><span class="at lg" data-t="@"></span><span class="lg" data-t="S"></span></span></span><span class="footer-mark" aria-hidden="true"><span class="wm"><span class="lg" data-t="L"></span><span class="at lg" data-t="@"></span><span class="lg" data-t="Silver"></span></span><span class="footer-comms">Communications</span></span></a>
 <ul class="footer-links">
 <li><a href="#shift">The Record</a></li>
 <li><a href="record-framework.html">The Framework</a></li>
@@ -668,6 +675,7 @@ footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 
 <li><a href="https://record.lasilvercommunications.com/" rel="me noopener" target="_blank">Newsletter</a></li>
 <li><a href="#contact">Start Here</a></li>
 </ul>
+</div>
 <p class="footer-copy">San Diego, California &middot; © 2026 LASilver Communications. All rights reserved. RECORD Framework&trade; and RECORD Scorecard&trade; are trademarks of LASilver Communications.</p>
 </footer>
 <script>

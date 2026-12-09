@@ -2,6 +2,14 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Homepage footer cleanup (index.html)
+
+**Why:** On mid-width screens the footer squeezed the long wordmark, the eight links and the copyright line into one row, so "L@Silver Communications" ran into "The Record" and link names broke across lines.
+
+- Footer is now two rows: logo and links on top, copyright line below a thin rule. Link names never break mid-name; the row wraps instead.
+- Footer logo now matches the header: the L@S chip plus "L@Silver" over "COMMUNICATIONS," drawn by CSS and hidden from screen readers like the header logo. The link name is still "LASilver Communications, home."
+- Checked with screenshots at 1440, 1280, 1024 and 390 pixels wide.
+
 ## 2026-12-09: Two services and a three-month first term (index.html)
 
 **Why:** No paying-client case study yet, so a six-month minimum asks a lot of a first client, and Category Ownership had no defined scope.
