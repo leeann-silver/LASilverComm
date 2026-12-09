@@ -89,7 +89,7 @@
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Three ways to work together",
+        "name": "Two ways to work together",
         "itemListElement": [
           {
             "@type": "Offer",
@@ -117,24 +117,7 @@
               "@type": "Service",
               "name": "Build the Record",
               "serviceType": "Ongoing authority-building retainer",
-              "description": "Monthly retainer with a six-month minimum. An ongoing partnership in which the record compounds over time, rather than a campaign with an end date. Re-measured every quarter against the RECORD scorecard.",
-              "provider": {
-                "@id": "https://lasilvercommunications.com/#organization"
-              },
-              "areaServed": {
-                "@type": "Country",
-                "name": "United States"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "availability": "https://schema.org/InStock",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Category Ownership",
-              "serviceType": "Category authority program",
-              "description": "Custom scope, by application. Comprehensive positioning for organizations committed to owning their category through sustained record-building.",
+              "description": "Monthly retainer that starts with a three-month term, timed to the first quarterly re-measure. An ongoing partnership in which the record compounds over time, rather than a campaign with an end date. Re-measured every quarter against the RECORD scorecard.",
               "provider": {
                 "@id": "https://lasilvercommunications.com/#organization"
               },
@@ -230,7 +213,7 @@
           "name": "How much does LASilver Communications cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The RECORD Diagnostic is $1,200, one time, delivered in three days. Build the Record is a monthly retainer with a six-month minimum. Category Ownership is custom and by application."
+            "text": "The RECORD Diagnostic is $1,200, one time, delivered in three days. Build the Record is a monthly retainer that starts with a three-month term, timed to your first quarterly re-measure. Most of the work shows over six months. Larger engagements are scoped by conversation."
           }
         },
         {
@@ -263,6 +246,8 @@
 .jump { font-family: var(--sans); font-size: .72rem; letter-spacing: .04em; color: var(--slate); margin-top: 2rem; line-height: 2; }
 .jump a { color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--hair); }
 .jump a:hover { color: var(--persimmon); }
+.services-more { font-family: var(--news); font-size: 1.05rem; color: var(--slate); margin-top: 2rem; }
+.services-more a { color: var(--navy); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 :root {
 --navy: #15233c;
@@ -399,7 +384,7 @@ h2.how em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 h2.services { font-family: var(--serif); font-size: clamp(2.25rem, 4vw, 4.5rem); font-weight: 500; line-height: 1.05; letter-spacing: -.02em; color: var(--navy); margin-bottom: 1rem; }
 h2.services em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 .services-sub { font-family: var(--news); font-weight: 300; font-style: italic; font-size: 1.15rem; color: var(--slate); max-width: 52ch; line-height: 1.6; margin-bottom: 4rem; }
-.plans-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; border-top: 1px solid var(--hair); border-left: 1px solid var(--hair); }
+.plans-grid { display: grid; grid-template-columns: 1fr 1fr; max-width: 980px; border-top: 1px solid var(--hair); border-left: 1px solid var(--hair); }
 .plan { padding: 3rem 2.5rem; border-right: 1px solid var(--hair); border-bottom: 1px solid var(--hair); display: flex; flex-direction: column; }
 .plan.featured { background: var(--navy); }
 .plan-tag { font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--slate); margin-bottom: 1.5rem; }
@@ -507,7 +492,7 @@ footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 
 <div class="kf-row"><dt>What gets measured</dt><dd>Six RECORD layers, scored against goals you agree to and re-measured every quarter.</dd></div>
 <div class="kf-row"><dt>The method</dt><dd>The RECORD Framework&trade;. Six layers of evidence, each with one habit to practice, adding up to one record that compounds.</dd></div>
 <div class="kf-row"><dt>Who it&rsquo;s for</dt><dd>Founders, executives and nonprofit leaders at B2B companies, professional services firms and mission-driven organizations whose expertise isn&rsquo;t showing up when buyers, funders, journalists or AI ask who to trust.</dd></div>
-<div class="kf-row"><dt>Where it starts</dt><dd>The RECORD Diagnostic. $1,200, one time, three days. Build the Record runs on a six-month minimum, re-measured every quarter.</dd></div>
+<div class="kf-row"><dt>Where it starts</dt><dd>The RECORD Diagnostic. $1,200, one time, three days. Build the Record starts with a three-month term, timed to your first quarterly re-measure.</dd></div>
 <div class="kf-row"><dt>Who runs it</dt><dd>Leeann Silver, founder. 25 years in public relations, including 13 years building Sugarwish from its earliest stage through its growth as a national gifting brand.</dd></div>
 </dl>
 </div>
@@ -582,13 +567,13 @@ footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 
 <section id="services">
 <div class="container">
 <span class="section-label">Work with Me</span>
-<h2 class="services">Three ways to work.<br><em>One direction.</em></h2>
+<h2 class="services">Two ways to work.<br><em>One direction.</em></h2>
 <p class="services-sub">I work with a limited number of clients at any one time. The work compounds. That's why the partnership is built to last.</p>
 <div class="plans-grid">
 <div class="plan"><p class="plan-tag">01</p><h3 class="plan-name">RECORD Diagnostic</h3><p class="plan-subtitle">Before strategy, diagnosis.</p><p class="plan-period">$1,200 &nbsp;·&nbsp; One-time &nbsp;·&nbsp; 3 days</p><div class="plan-divider"></div><p class="plan-desc"><em>Where does your authority break down?</em></p><p class="plan-desc">The RECORD Diagnostic examines what AI says about your category, what sources it relies on, how your own record supports your expertise, and where independent proof is missing.</p><p class="plan-desc">You leave with a clear picture of:</p><ul class="plan-list"><li>what AI currently knows about you</li><li>what evidence it can find</li><li>where your record is thin</li><li>which competitors are better supported</li><li>which RECORD layers need to be built</li><li>what to do next</li></ul><p class="plan-desc"><em>You get a scorecard, the diagnosis behind it, a map of what to build first and a call to walk through it.</em></p><a href="#contact" class="plan-btn">Start with a Diagnostic</a></div>
-<div class="plan featured"><p class="plan-tag">02</p><h3 class="plan-name">Build the Record</h3><p class="plan-subtitle">The work that compounds.</p><p class="plan-period">Monthly retainer &nbsp;·&nbsp; 6-month minimum</p><div class="plan-divider"></div><p class="plan-desc"><em>Once we know what is missing, we build it.</em></p><p class="plan-desc">Depending on the authority gap, the work can include original research, thought leadership, bylined articles, earned media, expert commentary, independent corroboration, owned source material and documentation.</p><p class="plan-desc">Every month adds another piece of evidence to the record. Every quarter you get an updated RECORD Scorecard showing what moved.</p><p class="plan-desc"><em>Measure &rarr; diagnose &rarr; build &rarr; repeat.</em></p><a href="#contact" class="plan-btn">Ask about Build the Record</a></div>
-<div class="plan"><p class="plan-tag">03</p><h3 class="plan-name">Category Ownership</h3><p class="plan-subtitle">Sustained authority for companies with something worth owning.</p><p class="plan-period">Custom &nbsp;·&nbsp; By application</p><div class="plan-divider"></div><p class="plan-desc">For organizations ready to build a durable position in their category.</p><p class="plan-desc">We build around your expertise, competitive landscape, media opportunity and authority goals, with the aim of making your company a source that buyers, journalists and AI systems repeatedly reference.</p><p class="plan-desc"><em>The goal isn't to publish more. It's to become harder to replace as a source.</em></p><a href="#contact" class="plan-btn">Apply for Category Ownership</a></div>
+<div class="plan featured"><p class="plan-tag">02</p><h3 class="plan-name">Build the Record</h3><p class="plan-subtitle">The work that compounds.</p><p class="plan-period">Monthly retainer &nbsp;·&nbsp; 3-month first term</p><div class="plan-divider"></div><p class="plan-desc"><em>Once we know what is missing, we build it.</em></p><p class="plan-desc">Depending on the authority gap, the work can include original research, thought leadership, bylined articles, earned media, expert commentary, independent corroboration, owned source material and documentation.</p><p class="plan-desc">Every month adds another piece of evidence to the record. Every quarter you get an updated RECORD Scorecard showing what moved.</p><p class="plan-desc">Starts with a three-month term, timed to your first re-measure. Most of the work shows over six months.</p><p class="plan-desc"><em>Measure &rarr; diagnose &rarr; build &rarr; repeat.</em></p><a href="#contact" class="plan-btn">Ask about Build the Record</a></div>
 </div>
+<p class="services-more">Need more than a monthly retainer covers? <a href="#contact">Let&rsquo;s talk.</a></p>
 </div>
 
 <div style="border-top:1px solid var(--hair);padding:56px 0 0;margin-top:56px;">
@@ -641,7 +626,7 @@ footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 
 <div class="hfaq-list">
 <div class="hfaq"><h3>What does LASilver Communications do?</h3><p>LASilver Communications is a San Diego PR firm for the AI era. We build the public record behind a company&rsquo;s expertise so buyers, clients, journalists and AI have credible evidence to reference. I start by measuring what AI says about you and your category, then build the original research, bylined articles, earned media and the behind-the-scenes page labels AI tools use to read it all correctly. The method is the RECORD Framework.</p></div>
 <div class="hfaq"><h3>How do you measure the record?</h3><p>I check whether AI tools cite you, whether they describe you correctly and what people do after they find you. Six layers, scored against goals you agree to, re-measured every quarter. You see exactly how every score was built, which means you can argue with it.</p><p class="hfaq-note">Method note: the RECORD Scorecard is built on the AMEC Integrated Evaluation Framework and the Barcelona Principles 3.0, the PR industry&rsquo;s measurement standards, and checked against the AMEC GEO Principles and the IAB&rsquo;s AI-visibility standard.</p></div>
-<div class="hfaq"><h3>What does it cost?</h3><p>The RECORD Diagnostic is $1,200, one time, delivered in three days. Build the Record is a monthly retainer with a six-month minimum, because the work compounds and a shorter window doesn&rsquo;t show you anything. Category Ownership is custom and by application.</p></div>
+<div class="hfaq"><h3>What does it cost?</h3><p>The RECORD Diagnostic is $1,200, one time, delivered in three days. Build the Record is a monthly retainer that starts with a three-month term, timed to your first quarterly re-measure. Most of the work shows over six months, because the work compounds. Larger engagements are scoped by conversation.</p></div>
 <div class="hfaq"><h3>Who founded LASilver Communications?</h3><p>Leeann Silver. 25 years in public relations, including 13 years building Sugarwish, the gifting brand, from its earliest stage through its growth as a national brand. She has also built communications inside global beauty brands. She wrote the RECORD Framework after watching the systems that influenced buyers start influencing AI.</p></div>
 </div>
 <p class="hfaq-more">More on how RECORD compares to GEO, PESO (paid, earned, shared and owned media) and AI visibility tools on the <a href="faq.html">full FAQ</a>.</p>
@@ -659,7 +644,6 @@ footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 
 <option value="" disabled selected>Interested in…</option>
 <option>The RECORD Diagnostic, I want to see where I stand</option>
 <option>Build the Record, I'm ready to start building</option>
-<option>Category Ownership, I want to own my category</option>
 <option>Not sure yet, help me figure it out</option>
 <option>I just have a question</option>
 </select>

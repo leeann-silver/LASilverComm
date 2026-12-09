@@ -2,6 +2,13 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Two services and a three-month first term (index.html)
+
+**Why:** No paying-client case study yet, so a six-month minimum asks a lot of a first client, and Category Ownership had no defined scope.
+
+- Build the Record now starts with a three-month term, timed to the first quarterly re-measure, with six months recommended. Updated on the service card, short version, cost FAQ and structured data.
+- Category Ownership removed as a service card, form option and structured data offer. Services heading now reads "Two ways to work." A line under the cards reads "Need more than a monthly retainer covers? Let's talk." The cost FAQ says larger engagements are scoped by conversation.
+
 ## 2026-12-09: Plain-language pass (index.html, record-framework.html)
 
 **Why:** A plain-language review flagged unexplained insider terms, doubled labels such as "Owned Own," mixed button labels and a form that assumed a work email. These fixes keep the homepage and framework page saying the same thing the same way.
