@@ -2,6 +2,14 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Slightly larger text (index.html, faq.html, record-framework.html)
+
+**Why:** Text read small across the site.
+
+- Base text size up about 6% on all three pages (16px to 17px), which scales headings and body text together.
+- Smallest labels bumped by one step (9px to 10px, 10px to 11px, 11px to 12px, and the tiniest rem labels slightly), so small caps stay readable.
+- Checked full-page screenshots of all three pages at 1440 and 390 pixels wide; nothing overflows.
+
 ## 2026-12-09: RECORD layers as a wheel (index.html)
 
 **Why:** Show the six layers as connected parts of one record instead of a list.

@@ -260,13 +260,13 @@
 --news: 'Newsreader', Georgia, 'Times New Roman', serif;
 --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; font-size: 106.25%; }
 body {
 background: var(--cream);
 color: var(--navy);
 font-family: var(--sans);
 font-weight: 400;
-font-size: 16px;
+font-size: 17px;
 line-height: 1.7;
 -webkit-font-smoothing: antialiased;
 }
@@ -292,7 +292,7 @@ nav.scrolled { border-bottom-color: var(--hair); }
 .nav-chip .las .at { color: var(--persimmon-bright); }
 .nav-logo { display: flex; flex-direction: column; line-height: 1; }
 .nav-logo .wm { font-size: 1.4rem; }
-.nav-comms { font-family: var(--sans); font-size: .56rem; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--slate); margin-top: 5px; padding-left: .06em; }
+.nav-comms { font-family: var(--sans); font-size: 0.62rem; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--slate); margin-top: 5px; padding-left: .06em; }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; }
 .nav-links a { font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--slate); text-decoration: none; transition: color .2s; }
 .nav-links a:hover { color: var(--persimmon); }
@@ -353,7 +353,7 @@ h2.measure em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 .client-zero h3 { font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 500; color: var(--navy); line-height: 1.2; margin-bottom: 1rem; }
 .client-zero h3 em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 .client-zero p { font-family: var(--news); font-size: 1.05rem; color: var(--slate); line-height: 1.75; margin-bottom: 1.5rem; }
-.client-zero-link { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--persimmon); text-decoration: none; border-bottom: 1px solid var(--persimmon); padding-bottom: 3px; }
+.client-zero-link { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--persimmon); text-decoration: none; border-bottom: 1px solid var(--persimmon); padding-bottom: 3px; }
 h2.how { font-family: var(--serif); font-size: clamp(2.25rem, 4vw, 4.5rem); font-weight: 500; line-height: 1.05; letter-spacing: -.02em; color: var(--navy); margin-bottom: 3.5rem; }
 h2.how em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 .rec-list { border-top: 1px solid var(--hair); max-width: 880px; }
@@ -362,7 +362,7 @@ h2.how em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 .rec-row:hover .rec-letter { background: var(--persimmon); transform: scale(1.06); }
 .rec-word { font-family: var(--serif); font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 500; color: var(--navy); line-height: 1.15; letter-spacing: -.01em; margin-bottom: .3rem; }
 .rec-desc { font-family: var(--news); font-weight: 300; font-style: italic; font-size: 1.4rem; color: var(--navy-soft); line-height: 1.45; }
-.rec-verb { display: inline-block; margin-left: .6rem; font-family: var(--sans); font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--persimmon); vertical-align: middle; background: transparent; padding: .15rem .5rem; border-radius: 2px; line-height: 1; }
+.rec-verb { display: inline-block; margin-left: .6rem; font-family: var(--sans); font-size: 0.68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--persimmon); vertical-align: middle; background: transparent; padding: .15rem .5rem; border-radius: 2px; line-height: 1; }
 /* RECORD wheel */
 .rec-wheel { position: relative; width: 760px; height: 800px; margin: 3rem auto 0; }
 .rec-wheel-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -398,7 +398,7 @@ h2.how em { font-style: italic; font-weight: 400; color: var(--persimmon); }
 .rec-stats { display: flex; gap: 2.5rem; }
 .rec-stat { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .rec-stat-num { font-family: var(--serif); font-size: 3.5rem; font-weight: 500; color: var(--navy); line-height: 1; letter-spacing: -.03em; }
-.rec-stat-label { font-family: var(--sans); font-size: .62rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--slate); margin-top: .35rem; }
+.rec-stat-label { font-family: var(--sans); font-size: 0.68rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--slate); margin-top: .35rem; }
 .framework-explore { display: inline-block; margin-top: 3rem; font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--cream-pure); background: var(--navy); text-decoration: none; padding: .9rem 2.25rem; transition: background .2s; }
 .framework-explore:hover { background: var(--persimmon); }
 #services { border-bottom: 1px solid var(--hair); }
@@ -455,7 +455,7 @@ footer { background: var(--navy); border-top: 1px solid rgba(185,194,205,.16); p
 .footer-mark { display: flex; flex-direction: column; line-height: 1; }
 .footer-logo .wm { font-size: 1.4rem; color: var(--cream-pure); }
 .footer-logo .wm .at { color: var(--persimmon-bright); }
-.footer-comms { font-family: var(--sans); font-size: .56rem; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--silver); margin-top: 5px; padding-left: .06em; }
+.footer-comms { font-family: var(--sans); font-size: 0.62rem; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--silver); margin-top: 5px; padding-left: .06em; }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1rem 2rem; list-style: none; margin: 0; padding: 0; }
 .footer-links a { white-space: nowrap; }
 .footer-links a { font-size: .7rem; letter-spacing: .12em; font-weight: 600; text-transform: uppercase; color: var(--silver); text-decoration: none; transition: color .2s; }
@@ -522,8 +522,8 @@ footer { text-align: center; padding: 2.5rem 1.5rem 2rem; }
 <div class="container">
 <span class="section-label">What clients say</span>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;margin-top:28px;">
-<blockquote style="margin:0;"><p style="font-family:var(--serif);font-size:clamp(1.1rem,1.8vw,1.35rem);font-style:italic;color:var(--navy);line-height:1.55;margin-bottom:18px;text-wrap:pretty;">&ldquo;My work no longer says &lsquo;call me because I sell houses.&rsquo; It says &lsquo;trust me to help you understand the market.&rsquo;&rdquo;</p><cite style="font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--persimmon);font-style:normal;">Kim Harizman, KMS Team at Compass</cite></blockquote>
-<blockquote style="margin:0;"><p style="font-family:var(--serif);font-size:clamp(1.1rem,1.8vw,1.35rem);font-style:italic;color:var(--navy);line-height:1.55;margin-bottom:18px;text-wrap:pretty;">&ldquo;Now when someone sees my website, I feel like they get a sense of what it&rsquo;s like to work with me, before we&rsquo;ve even met.&rdquo;</p><cite style="font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--persimmon);font-style:normal;">Philip Pelkington, Philip Pelkington Vocal Studios</cite></blockquote>
+<blockquote style="margin:0;"><p style="font-family:var(--serif);font-size:clamp(1.1rem,1.8vw,1.35rem);font-style:italic;color:var(--navy);line-height:1.55;margin-bottom:18px;text-wrap:pretty;">&ldquo;My work no longer says &lsquo;call me because I sell houses.&rsquo; It says &lsquo;trust me to help you understand the market.&rsquo;&rdquo;</p><cite style="font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--persimmon);font-style:normal;">Kim Harizman, KMS Team at Compass</cite></blockquote>
+<blockquote style="margin:0;"><p style="font-family:var(--serif);font-size:clamp(1.1rem,1.8vw,1.35rem);font-style:italic;color:var(--navy);line-height:1.55;margin-bottom:18px;text-wrap:pretty;">&ldquo;Now when someone sees my website, I feel like they get a sense of what it&rsquo;s like to work with me, before we&rsquo;ve even met.&rdquo;</p><cite style="font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--persimmon);font-style:normal;">Philip Pelkington, Philip Pelkington Vocal Studios</cite></blockquote>
 </div>
 </div>
 </section>
