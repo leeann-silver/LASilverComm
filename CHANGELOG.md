@@ -9,6 +9,7 @@ A running record of changes to lasilvercommunications.com: what changed, where a
 - Philip Pelkington's quote added under Kim Harizman's in the Work with Me section, same style, with a thin rule between them.
 - Quote kept in his words; only spacing and quotation marks tidied. Credit line: "Philip Pelkington, Founder, Philip Pelkington Vocal Studios," with a smaller line naming Natalie Jane, Brianna Mazzola of 3quency and Broadway work.
 - Checked with screenshots at 1280 and 390 pixels wide.
+- Follow-up: "Thank you, Leeann!" now stays together, and the quote balances its lines, so no single word sits alone on the last line.
 
 ## 2026-12-09: Homepage footer cleanup (index.html)
 
