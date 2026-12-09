@@ -2,6 +2,20 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Plain-language pass (index.html, record-framework.html)
+
+**Why:** A plain-language review flagged unexplained insider terms, doubled labels such as "Owned Own," mixed button labels and a form that assumed a work email. These fixes keep the homepage and framework page saying the same thing the same way.
+
+- Insider terms explained the first time they appear: GEO (short version), PESO (FAQ pointer), ad value equivalency, citation vs. mention, and Benchmark, Current and Goal (measurement). AMEC and the Barcelona Principles moved into a method note under the plain explanation.
+- "Your record" defined once in the short version and on the framework page intro.
+- Homepage framework list now reads "Record: what you publish" and so on, so screen readers and AI tools no longer read "Owned Own." The letter circles are hidden from screen readers. Layer examples live on the framework page only, linked as "See examples of each layer."
+- Framework page: each card leads with the habit in plain words ("What you publish: ..."), and "What good looks like" is rewritten without jargon, plus one example per layer. Tags renamed: Structured data, One consistent name, Resource libraries, Links from other sites. The behaviors band reads "Record: Publish" in page order and looks the same. Two broken lines where an em-dash had been removed are fixed.
+- Buttons: "Start with a Diagnostic" everywhere for the Diagnostic, "Ask about Build the Record," "Apply for Category Ownership" (was "Request Access"). Framework page "Services" nav link is now "Work with Me"; "Learn More" is now "See how we work."
+- Form: "Your email" (was "Your work email"), new "I just have a question" option and an optional question box. Note under the button says what happens next.
+- Client Zero explained in one line; link reads "Read the Client Zero log in my newsletter, The Record." Footer "Substack" links now read "Newsletter."
+- Homepage FAQ structured data updated to match the visible answers. Added an "On this page" line under the hero, since the menu is hidden on phones.
+- Checked with desktop and phone screenshots of every changed section.
+
 ## 2026-12-01: RECORD Audit renamed RECORD Diagnostic (index.html, faq.html, record-framework.html)
 
 **Why:** Renamed so prospects don't confuse it with an SEO or site audit, and so it reads as an addition to a client's existing agency or marketing team rather than a grade of their work. Matches the Drive templates, agreement and tracker.

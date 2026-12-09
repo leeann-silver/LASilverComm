@@ -421,6 +421,10 @@
       color: var(--slate);
     }
 
+    .beh-cell { display: flex; flex-direction: column; align-items: center; }
+    .beh-letter { order: 1; } .beh-action { order: 2; } .beh-noun { order: 3; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
     /* ── REFERENCE GRID ── */
     .reference { background: var(--navy); padding: 88px 56px; }
     .ref-inner { max-width: 1080px; margin: 0 auto; }
@@ -547,7 +551,7 @@
   "mainEntityOfPage": "https://lasilvercommunications.com/record-framework.html",
   "inLanguage": "en-US",
   "datePublished": "2026-06-19",
-  "dateModified": "2026-10-07",
+  "dateModified": "2026-12-09",
   "author": {
     "@id": "https://lasilvercommunications.com/#leeann-silver"
   },
@@ -619,7 +623,7 @@
     <li><a href="#framework">The Framework</a></li>
     <li><a href="#behaviors">The Behaviors</a></li>
     <li><a href="/faq.html">FAQ</a></li>
-    <li><a href="/#services">Services</a></li>
+    <li><a href="/#services">Work with Me</a></li>
   </ul>
   <a href="/#contact" class="nav-cta">Start with a Diagnostic</a>
 </nav>
@@ -647,9 +651,9 @@
       <h2>Authority isn't built through<br><em>isolated campaigns.</em><br>It compounds.</h2>
     </div>
     <div class="intro-right">
-      <p>A growing body of work, built in layers and practiced as behaviors, is the thing that causes AI and buyers to reach for your name first. The RECORD Framework gives that body of work a structure.</p>
-      <p style="margin-top:20px;font-size:0.95rem;color:var(--persimmon);font-family:var(--sans);font-weight:600;letter-spacing:0.04em;">Not a checklist   a compounding system. Each layer strengthens the next.</p>
-      <p style="margin-top:14px;font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--slate);line-height:2;">Record · Expertise · Corroboration · Owned · Recognition · Documentation</p>
+      <p>Buyers, reporters and AI tools decide who to trust by checking the evidence. Your record is that evidence: what you&rsquo;ve published, what others have said about you, what your own site says, and how clearly all of it is labeled online. RECORD sorts it into six layers, so you can see which are strong, which are thin and what to build next.</p>
+      <p style="margin-top:20px;font-size:0.95rem;color:var(--persimmon);font-family:var(--sans);font-weight:600;letter-spacing:0.04em;">Not a checklist. Each layer makes the next one stronger.</p>
+      <p style="margin-top:14px;">RECORD stands for the six layers below: Record, Expertise, Corroboration, Owned, Recognition and Documentation. Each comes with one habit to practice: publish, think, validate, own, earn and structure. Those are the six behaviors.</p>
       <div class="intro-meta">
         <div class="meta-item">
           <span class="meta-num">6</span>
@@ -673,7 +677,7 @@
 
   <!-- R   RECORD -->
   <div class="card">
-    <div class="card-left">
+    <div class="card-left" aria-hidden="true">
       <div class="card-circle">R</div>
       <div class="card-divider"></div>
       <span class="card-num">01 / 06</span>
@@ -683,8 +687,8 @@
     <div class="card-right">
       <span class="card-kw">Record</span>
       <h2 class="card-title">Build the body of work.</h2>
-      <p class="card-desc">The ideas, insights, research and evidence that accumulate over time.</p>
-      <p class="card-good"><span>What good looks like</span>A steady cadence of assets that each carry at least one claim a machine could lift and attribute.</p>
+      <p class="card-desc">What you publish: articles, reports, research and announcements, building up over time.</p>
+      <p class="card-good"><span>What good looks like</span>You publish on a steady schedule, and each piece has at least one clear finding someone could quote and credit to you.<span class="card-ex" style="display:inline;font:inherit;letter-spacing:normal;text-transform:none;color:inherit;margin:0;"> For example, a quarterly report with one finding a reporter could quote.</span></p>
       <div class="asset-tags">
         <span class="tag">Articles</span>
         <span class="tag">Reports</span>
@@ -698,7 +702,7 @@
 
   <!-- E   EXPERTISE -->
   <div class="card">
-    <div class="card-left">
+    <div class="card-left" aria-hidden="true">
       <div class="card-circle">E</div>
       <div class="card-divider"></div>
       <span class="card-num">02 / 06</span>
@@ -708,8 +712,8 @@
     <div class="card-right">
       <span class="card-kw">Expertise</span>
       <h2 class="card-title">Have something worth citing.</h2>
-      <p class="card-desc">Original thinking, firsthand experience, informed opinions and useful answers.</p>
-      <p class="card-good"><span>What good looks like</span>A named framework with a canonical definition page, authored by a named practitioner with a traceable record.</p>
+      <p class="card-desc">What you think that&rsquo;s worth citing: original ideas, firsthand experience, informed opinions and useful answers.</p>
+      <p class="card-good"><span>What good looks like</span>A named method with its own page that defines it, written by a named person whose track record people can check.<span class="card-ex" style="display:inline;font:inherit;letter-spacing:normal;text-transform:none;color:inherit;margin:0;"> For example, the page you&rsquo;re reading now.</span></p>
       <div class="asset-tags">
         <span class="tag">Analysis</span>
         <span class="tag">Frameworks</span>
@@ -722,7 +726,7 @@
 
   <!-- C   CORROBORATION -->
   <div class="card">
-    <div class="card-left">
+    <div class="card-left" aria-hidden="true">
       <div class="card-circle">C</div>
       <div class="card-divider"></div>
       <span class="card-num">03 / 06</span>
@@ -732,8 +736,8 @@
     <div class="card-right">
       <span class="card-kw">Corroboration</span>
       <h2 class="card-title">Let others prove it.</h2>
-      <p class="card-desc">Independent reporting, third-party sources, customers, institutions and other credible evidence.</p>
-      <p class="card-good"><span>What good looks like</span>Key claims each supported by two or more independent sources the brand does not control.</p>
+      <p class="card-desc">What others confirm about you: news coverage, customers, analysts, institutions and other sources you don&rsquo;t control.</p>
+      <p class="card-good"><span>What good looks like</span>Each key claim about you is backed by at least two independent sources.<span class="card-ex" style="display:inline;font:inherit;letter-spacing:normal;text-transform:none;color:inherit;margin:0;"> For example, a news story and a customer case study making the same claim.</span></p>
       <div class="asset-tags">
         <span class="tag">Earned media</span>
         <span class="tag">Podcasts</span>
@@ -747,7 +751,7 @@
 
   <!-- O   OWNED -->
   <div class="card">
-    <div class="card-left">
+    <div class="card-left" aria-hidden="true">
       <div class="card-circle">O</div>
       <div class="card-divider"></div>
       <span class="card-num">04 / 06</span>
@@ -757,12 +761,12 @@
     <div class="card-right">
       <span class="card-kw">Owned</span>
       <h2 class="card-title">Give people a source to reference.</h2>
-      <p class="card-desc">Your website, research, reports, FAQs, original data and other authoritative material.</p>
-      <p class="card-good"><span>What good looks like</span>Pages AI can read easily, with clear definitions near the top and FAQ answers that stand on their own.</p>
+      <p class="card-desc">What you own: your website, research, reports, FAQs, original data and other reference material you control.</p>
+      <p class="card-good"><span>What good looks like</span>Pages that say clearly what you do near the top, with FAQ answers that make sense on their own.<span class="card-ex" style="display:inline;font:inherit;letter-spacing:normal;text-transform:none;color:inherit;margin:0;"> For example, an FAQ where each answer works in its first sentence.</span></p>
       <div class="asset-tags">
         <span class="tag">Website</span>
         <span class="tag">Pillar pages</span>
-        <span class="tag">Knowledge assets</span>
+        <span class="tag">Resource libraries</span>
         <span class="tag">Profiles</span>
         <span class="tag">FAQs</span>
         <span class="tag">Blogs</span>
@@ -772,7 +776,7 @@
 
   <!-- R   RECOGNITION -->
   <div class="card">
-    <div class="card-left">
+    <div class="card-left" aria-hidden="true">
       <div class="card-circle">R</div>
       <div class="card-divider"></div>
       <span class="card-num">05 / 06</span>
@@ -782,22 +786,22 @@
     <div class="card-right">
       <span class="card-kw">Recognition</span>
       <h2 class="card-title">Earn recognition beyond your own channels.</h2>
-      <p class="card-desc">AI citations, media coverage, industry recognition, speaking, awards, associations and other signals that establish relevance.</p>
-      <p class="card-good"><span>What good looks like</span>Named or linked citation across multiple platforms on unbranded, discovery-intent prompts.</p>
+      <p class="card-desc">What you earn beyond your own channels: AI citations, media quotes, speaking invitations, awards and memberships.</p>
+      <p class="card-good"><span>What good looks like</span>More than one AI tool names or links to you when someone asks for an expert in your field without using your name.<span class="card-ex" style="display:inline;font:inherit;letter-spacing:normal;text-transform:none;color:inherit;margin:0;"> For example, ChatGPT naming you when someone asks &ldquo;who should I hire for this?&rdquo;</span></p>
       <div class="asset-tags">
         <span class="tag">AI citations</span>
         <span class="tag">Media quotes</span>
         <span class="tag">Speaking invitations</span>
         <span class="tag">Analyst mentions</span>
         <span class="tag">Awards</span>
-        <span class="tag">Backlinks</span>
+        <span class="tag">Links from other sites</span>
       </div>
     </div>
   </div>
 
   <!-- D   DOCUMENTATION -->
   <div class="card">
-    <div class="card-left">
+    <div class="card-left" aria-hidden="true">
       <div class="card-circle">D</div>
       <div class="card-divider"></div>
       <span class="card-num">06 / 06</span>
@@ -807,12 +811,12 @@
     <div class="card-right">
       <span class="card-kw">Documentation</span>
       <h2 class="card-title">Make the evidence clear and findable.</h2>
-      <p class="card-desc">Organize and structure information so people and machines can understand what it is, who said it and why it matters.</p>
-      <p class="card-good"><span>What good looks like</span>Valid schema across key pages, one canonical entity name, zero collisions with unrelated entities.</p>
+      <p class="card-desc">How you structure it all, so people and machines can tell what it is, who said it and why it matters.</p>
+      <p class="card-good"><span>What good looks like</span>One company name used the same way everywhere, structured data on key pages (behind-the-scenes labels that search engines and AI tools read), and no mix-ups with similarly named companies.<span class="card-ex" style="display:inline;font:inherit;letter-spacing:normal;text-transform:none;color:inherit;margin:0;"> For example, your name, title and company matching on your site, LinkedIn and every bio.</span></p>
       <div class="asset-tags">
-        <span class="tag">Schema</span>
+        <span class="tag">Structured data</span>
         <span class="tag">Metadata</span>
-        <span class="tag">Entity consistency</span>
+        <span class="tag">One consistent name</span>
         <span class="tag">Profiles</span>
         <span class="tag">Structured content</span>
       </div>
@@ -825,34 +829,34 @@
 <section class="behaviors" id="behaviors">
   <div class="beh-inner">
     <div class="beh-cell">
-      <span class="beh-letter">R</span>
+      <span class="beh-letter" aria-hidden="true">R</span>
+      <span class="beh-noun">Record</span><span class="sr-only">: </span>
       <span class="beh-action">Publish</span>
-      <span class="beh-noun">Record</span>
     </div>
     <div class="beh-cell">
-      <span class="beh-letter">E</span>
+      <span class="beh-letter" aria-hidden="true">E</span>
+      <span class="beh-noun">Expertise</span><span class="sr-only">: </span>
       <span class="beh-action">Think</span>
-      <span class="beh-noun">Expertise</span>
     </div>
     <div class="beh-cell">
-      <span class="beh-letter">C</span>
+      <span class="beh-letter" aria-hidden="true">C</span>
+      <span class="beh-noun">Corroboration</span><span class="sr-only">: </span>
       <span class="beh-action">Validate</span>
-      <span class="beh-noun">Corroboration</span>
     </div>
     <div class="beh-cell">
-      <span class="beh-letter">O</span>
+      <span class="beh-letter" aria-hidden="true">O</span>
+      <span class="beh-noun">Owned</span><span class="sr-only">: </span>
       <span class="beh-action">Own</span>
-      <span class="beh-noun">Owned</span>
     </div>
     <div class="beh-cell">
-      <span class="beh-letter">R</span>
+      <span class="beh-letter" aria-hidden="true">R</span>
+      <span class="beh-noun">Recognition</span><span class="sr-only">: </span>
       <span class="beh-action">Earn</span>
-      <span class="beh-noun">Recognition</span>
     </div>
     <div class="beh-cell">
-      <span class="beh-letter">D</span>
+      <span class="beh-letter" aria-hidden="true">D</span>
+      <span class="beh-noun">Documentation</span><span class="sr-only">: </span>
       <span class="beh-action">Structure</span>
-      <span class="beh-noun">Documentation</span>
     </div>
   </div>
 </section>
@@ -861,18 +865,18 @@
 <section class="cta">
   <span class="cta-ey">Start Here</span>
   <h2>Find out where your<br><em>record stands today.</em></h2>
-  <p style="font-family:var(--corm);font-size:1.25rem;font-weight:500;color:var(--navy);font-style:italic;margin-bottom:24px;">The strongest brands don't chase visibility   they build authority.</p>
+  <p style="font-family:var(--corm);font-size:1.25rem;font-weight:500;color:var(--navy);font-style:italic;margin-bottom:24px;">The strongest brands don't chase visibility. They build authority.</p>
   <p>Before strategy, diagnosis. The RECORD Diagnostic scores where you stand on all six RECORD layers, shows what AI says about you and what evidence it relies on, and delivers a clear roadmap for closing the gap.</p>
   <div class="btn-row">
     <a href="/#contact" class="btn-p">Start with a Diagnostic</a>
-    <a href="/" class="btn-g">Learn More</a>
+    <a href="/#services" class="btn-g">See how we work</a>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
   <a href="/" class="foot-logo">L<span>@</span>Silver Communications</a>
-  <small><a href="https://www.linkedin.com/in/leeann-silver/" rel="me noopener" target="_blank">LinkedIn</a> &middot; <a href="https://record.lasilvercommunications.com/" rel="me noopener" target="_blank">Substack</a> &middot; San Diego, California &middot; © 2026 LASilver Communications. All rights reserved. RECORD Framework&trade; and RECORD Scorecard&trade; are trademarks of LASilver Communications.</small>
+  <small><a href="https://www.linkedin.com/in/leeann-silver/" rel="me noopener" target="_blank">LinkedIn</a> &middot; <a href="https://record.lasilvercommunications.com/" rel="me noopener" target="_blank">Newsletter</a> &middot; San Diego, California &middot; © 2026 LASilver Communications. All rights reserved. RECORD Framework&trade; and RECORD Scorecard&trade; are trademarks of LASilver Communications.</small>
 </footer>
 
 <script>
