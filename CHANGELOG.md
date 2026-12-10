@@ -2,6 +2,17 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-09: Hero refresh and menu fix (index.html)
+
+**Why:** The hero felt flat, and PR wasn't named, so it read like an SEO or GEO firm. The top menu also wrapped onto two lines at laptop widths after the text-size bump.
+
+- "Become the Source." now in persimmon; short persimmon rule before the "LASilver Communications" label.
+- Paragraph opens in bold: "A modern PR firm that builds the public record." Rest reworded to avoid repeating "public record"; the two paragraphs merged into one.
+- Main button now persimmon, with a new "How RECORD works" link beside it.
+- Kept: label, headline, and "AI is changing where reputation gets formed."
+- Menu: links never wrap; spacing tightens at mid widths and links hide under 1060px (button stays).
+- Checked with screenshots at 1440, 1280, 1100, 1024 and 390 pixels wide.
+
 ## 2026-12-09: The Record section redesigned (index.html)
 
 **Why:** The headline stacked into a tall narrow column next to two short paragraphs, leaving a large empty navy area.
