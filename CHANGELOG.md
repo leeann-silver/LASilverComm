@@ -2,6 +2,15 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-10: Skim-test fixes and Client Zero numbers (index.html)
+
+**Why:** Pass the skim test and pair stories with real numbers.
+
+- Client Zero now carries the published numbers from the Sep 24, 2026 post "Client Zero: what two months of work actually moved": July 2026 baseline zero citations out of 295 sources, zero mentions, zero share of the conversation; by September, 20 percent share of the conversation and ChatGPT and Claude naming the firm, outside citations still zero. Bold close: "Everything I could fix alone moved. The part that needs other people didn't." Update after the Jan 4, 2027 re-measure.
+- The Record: "Now it's an asset." in bold.
+- About: bold lead-in "I've spent 25 years in PR," (Sugarwish "first employee" confirmed correct).
+- Homepage FAQ: "a San Diego PR firm for the AI era" replaced with "a modern San Diego PR firm that builds the public record"; second sentence reworded to avoid repetition. FAQ structured data updated to match.
+
 ## 2026-12-10: Monitoring tools framed as partners (faq.html)
 
 **Why:** Leeann uses AI monitoring tools; the copy shouldn't read as a knock on them.
