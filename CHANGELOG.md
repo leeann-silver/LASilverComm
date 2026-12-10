@@ -2,6 +2,17 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-10: Question subheads, comparison table, bold key phrases (index.html, faq.html)
+
+**Why:** AI tools and skimmers read headings and bold text first. Questions give AI a plain hook to match what people ask; tables and bold phrases are easy to pull from.
+
+- Homepage: each orange section label is now a question that is part of the section heading: What is LASilver Communications? / What do clients say about LASilver? / Why does earned media matter more now? / What is the RECORD Framework? / How do I work with LASilver Communications? / Who is Leeann Silver? / How do I get started? Big display lines unchanged.
+- Question labels set in sentence case (not all caps), slightly larger. Short row labels stay in caps.
+- Homepage FAQ: "a San Diego PR firm" and "$1,200, one time, delivered in three days" in bold.
+- FAQ page: comparison table (RECORD, GEO, SEO, PESO Model, AI monitoring tools: what it is, the question it answers, what success looks like) at the top of How RECORD compares, plus "RECORD works alongside all of these." Scrolls sideways on phones.
+- FAQ page: one bold punchline in each of the 12 answers.
+- Checked with screenshots at 1440 and 390 pixels wide; nothing overflows.
+
 ## 2026-12-10: Heading structure (index.html, record-framework.html, faq.html)
 
 **Why:** AI tools and skimmers read headings first. Several key items were styled like headings but not marked up as headings, so the pages read as flat structure.

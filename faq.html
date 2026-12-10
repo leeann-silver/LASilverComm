@@ -342,6 +342,17 @@ html { font-size: 106.25%; }
       scroll-margin-top: 88px;
     }
     .faq-category:first-of-type { margin-top: 0; }
+    .faq-answer strong { font-weight: 600; color: var(--navy); }
+    .compare-wrap { overflow-x: auto; margin: 8px 0 18px; -webkit-overflow-scrolling: touch; }
+    .compare { width: 100%; min-width: 620px; border-collapse: collapse; font-family: var(--news); font-size: .98rem; line-height: 1.45; color: var(--navy); }
+    .compare th, .compare td { text-align: left; vertical-align: top; padding: 14px 14px 14px 0; border-bottom: 1px solid var(--hair); }
+    .compare thead th { font-family: var(--sans); font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--persimmon); padding-top: 0; }
+    .compare tbody th { font-family: var(--sans); font-size: .8rem; font-weight: 600; letter-spacing: .04em; white-space: nowrap; padding-right: 18px; }
+    .compare tr.is-record th, .compare tr.is-record td { background: rgba(188,75,41,.06); }
+    .compare tr.is-record th { color: var(--persimmon); padding-left: 10px; }
+    .compare-note { font-family: var(--news); font-size: 1rem; line-height: 1.6; color: var(--navy); margin: 0 0 28px; }
+    .compare-note strong { font-weight: 600; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     .faq-item { border-bottom: 1px solid var(--hair); }
     .faq-item summary {
       font-family: var(--corm); font-size: 1.25rem; font-weight: 500;
@@ -458,58 +469,73 @@ html { font-size: 106.25%; }
   <details class="faq-item">
     <summary><h3 class="faq-q">Who is RECORD for?</h3></summary>
     <div class="faq-answer">
-      <p>Founders, executives and expert-led brands whose expertise isn't showing up when buyers, journalists or AI ask who to trust, from a solo practitioner to a larger firm. The scorecard scales: a solo client tracks a few audience numbers, and a larger company adds a full audience survey.</p>
+      <p>Founders, executives and expert-led brands <strong>whose expertise isn't showing up when buyers, journalists or AI ask who to trust</strong>, from a solo practitioner to a larger firm. The scorecard scales: a solo client tracks a few audience numbers, and a larger company adds a full audience survey.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">Is RECORD a build method or a measurement method?</h3></summary>
     <div class="faq-answer">
-      <p>Both. The RECORD Framework&trade; says what a company's public record needs: six layers, from what it publishes to whether independent sources back it up and whether AI can read it. The RECORD Scorecard&trade; measures each layer against a benchmark and goals the client agrees to, then re-measures every quarter. The framework tells you what to build. The scorecard tells you whether it worked.</p>
+      <p>Both. The RECORD Framework&trade; says what a company's public record needs: six layers, from what it publishes to whether independent sources back it up and whether AI can read it. The RECORD Scorecard&trade; measures each layer against a benchmark and goals the client agrees to, then re-measures every quarter. <strong>The framework tells you what to build. The scorecard tells you whether it worked.</strong></p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">What is AI drift?</h3></summary>
     <div class="faq-answer">
-      <p>When AI describes a company in a way that no longer matches the company. It comes in two kinds. Wrong facts, like a made-up detail or a mix-up with another company. And old stories told with new facts: every detail is right, but the answer still describes the company by a strategy or positioning it has moved past. The RECORD Scorecard measures them separately because the fixes are different.</p>
+      <p><strong>When AI describes a company in a way that no longer matches the company.</strong> It comes in two kinds. Wrong facts, like a made-up detail or a mix-up with another company. And old stories told with new facts: every detail is right, but the answer still describes the company by a strategy or positioning it has moved past. The RECORD Scorecard measures them separately because the fixes are different.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">What does a client need to provide?</h3></summary>
     <div class="faq-answer">
-      <p>Very little. Read-only access to Google Search Console and Google Analytics, a monthly total of new leads and pipeline, and one question added to the contact form: "How did you hear about us?", with an AI assistant option. No passwords and no CRM access. Everything else I measure from public sources and my own tools.</p>
+      <p><strong>Very little.</strong> Read-only access to Google Search Console and Google Analytics, a monthly total of new leads and pipeline, and one question added to the contact form: "How did you hear about us?", with an AI assistant option. No passwords and no CRM access. Everything else I measure from public sources and my own tools.</p>
     </div>
   </details>
 
   <h2 class="faq-category" id="compare">How RECORD compares</h2>
 
+  <div class="compare-wrap">
+  <table class="compare">
+    <caption class="sr-only">How RECORD compares to GEO, SEO, the PESO Model and AI monitoring tools</caption>
+    <thead><tr><th scope="col"></th><th scope="col">What it is</th><th scope="col">The question it answers</th><th scope="col">What success looks like</th></tr></thead>
+    <tbody>
+      <tr class="is-record"><th scope="row">RECORD</th><td>A PR framework for building and measuring the public record</td><td>Did the work become evidence people and AI trust and repeat accurately?</td><td>Journalists quote you, AI cites you correctly, peers recommend you</td></tr>
+      <tr><th scope="row">GEO</th><td>Generative engine optimization</td><td>Do you show up in AI answers?</td><td>Being cited in AI answers</td></tr>
+      <tr><th scope="row">SEO</th><td>Search engine optimization</td><td>Do you rank in search?</td><td>Page-one rankings</td></tr>
+      <tr><th scope="row">PESO Model</th><td>Gini Dietrich&rsquo;s way of sorting media: paid, earned, shared, owned</td><td>Where does the work live?</td><td>Each channel doing its job</td></tr>
+      <tr><th scope="row">AI monitoring tools</th><td>Software that tracks what AI says about you</td><td>What is AI saying now?</td><td>A number to watch</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="compare-note"><strong>RECORD works alongside all of these.</strong> GEO is a result, SEO earns rankings, PESO organizes the work and monitoring tools take the temperature. RECORD shows whether it all added up to a record, and what to build next.</p>
+
   <details class="faq-item">
     <summary><h3 class="faq-q">How is RECORD different from GEO or AI visibility services?</h3></summary>
     <div class="faq-answer">
-      <p>AI visibility services report whether you show up in AI answers. LASilver Communications builds the record that makes you show up, and measures it. RECORD shows what exists in your public record, what's missing and what to build next, across six layers. First I find where your record is thin. Then I build what's missing.</p>
+      <p>AI visibility services report whether you show up in AI answers. <strong>LASilver Communications builds the record that makes you show up, and measures it.</strong> RECORD shows what exists in your public record, what's missing and what to build next, across six layers. First I find where your record is thin. Then I build what's missing.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">Is RECORD a GEO framework?</h3></summary>
     <div class="faq-answer">
-      <p>No. GEO, generative engine optimization, is the name for one outcome: showing up in AI answers. RECORD is a PR framework for building the public record behind a company's reputation, and AI is one of the places that record gets read. It covers what GEO covers, whether AI can find and cite you, and adds what PR has always done: earned coverage, independent corroboration and a reputation people trust. GEO is a result. The record is what produces it.</p>
+      <p>No. GEO, generative engine optimization, is the name for one outcome: showing up in AI answers. RECORD is a PR framework for building the public record behind a company's reputation, and AI is one of the places that record gets read. It covers what GEO covers, whether AI can find and cite you, and adds what PR has always done: earned coverage, independent corroboration and a reputation people trust. <strong>GEO is a result. The record is what produces it.</strong></p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">How is RECORD different from the PESO Model?</h3></summary>
     <div class="faq-answer">
-      <p>They answer different questions and work together. PESO, created by Gini Dietrich, sorts media by type: paid, earned, shared and owned, each with its own job. RECORD measures whether the earned and owned work added up to a public record that people and AI can find, trust and repeat accurately. PESO asks where the work lives. RECORD asks whether it became evidence: a journalist quoting you, an AI answer citing you, a peer recommending you when you're not in the room.</p>
+      <p>They answer different questions and work together. PESO, created by Gini Dietrich, sorts media by type: paid, earned, shared and owned, each with its own job. RECORD measures whether the earned and owned work added up to a public record that people and AI can find, trust and repeat accurately. <strong>PESO asks where the work lives. RECORD asks whether it became evidence</strong>: a journalist quoting you, an AI answer citing you, a peer recommending you when you're not in the room.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">Why isn't this just SEO with new jargon?</h3></summary>
     <div class="faq-answer">
-      <p>SEO earns rankings. RECORD builds the record that makes AI choose you as a source. You can rank on page one and still never be cited in an AI answer if nothing independent backs you up, your expertise isn't attached to a name and AI can't read your site clearly. RECORD catches that gap. SEO tools don't.</p>
+      <p><strong>SEO earns rankings. RECORD builds the record that makes AI choose you as a source.</strong> You can rank on page one and still never be cited in an AI answer if nothing independent backs you up, your expertise isn't attached to a name and AI can't read your site clearly. RECORD catches that gap. SEO tools don't.</p>
     </div>
   </details>
 
@@ -518,28 +544,28 @@ html { font-size: 106.25%; }
   <details class="faq-item">
     <summary><h3 class="faq-q">How do you measure whether RECORD is working?</h3></summary>
     <div class="faq-answer">
-      <p>With the RECORD Scorecard. Each of the six layers gets a benchmark at the Diagnostic, a goal we agree on and a re-measure every quarter, on the same date with the same prompts. AI numbers are 30-day averages, never a single night, because AI answers change daily. Next to the RECORD Score, I report whether people noticed: search demand, inquiries and pipeline. The two are shown side by side and never blended, so a good score can't hide a quiet phone.</p>
+      <p>With the RECORD Scorecard. Each of the six layers gets a benchmark at the Diagnostic, a goal we agree on and a re-measure every quarter, on the same date with the same prompts. AI numbers are 30-day averages, never a single night, because AI answers change daily. Next to the RECORD Score, I report whether people noticed: search demand, inquiries and pipeline. The two are shown side by side and never blended, so <strong>a good score can't hide a quiet phone</strong>.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">Is there one score that tells me my AI visibility?</h3></summary>
     <div class="faq-answer">
-      <p>Not one you should trust on its own. AMEC and the IAB both warn against single opaque scores, for the same reason the industry dropped ad value equivalency: one number hides the work behind it. The RECORD Score is a summary, not a verdict. You see the six layer scores it's built from, every metric behind each layer and where each number came from. And it's always reported next to what people actually did, never in place of it.</p>
+      <p>Not one you should trust on its own. AMEC and the IAB both warn against single opaque scores, for the same reason the industry dropped ad value equivalency: one number hides the work behind it. <strong>The RECORD Score is a summary, not a verdict.</strong> You see the six layer scores it's built from, every metric behind each layer and where each number came from. And it's always reported next to what people actually did, never in place of it.</p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">How is this different from an AI visibility monitoring tool?</h3></summary>
     <div class="faq-answer">
-      <p>Monitoring tools track what AI says about you. They're useful, and I use one: Spyglasses is my tool of record. But a tool gives you a number. RECORD tells you what to do about it. If your citation rate drops, RECORD shows which of the six layers is thin enough to cause it. If AI starts describing you by a strategy you dropped, RECORD treats that differently from a factual error, because the fix is different. A thermometer tells you there's a fever. You still need a diagnosis.</p>
+      <p>Monitoring tools track what AI says about you. They're useful, and I use one: Spyglasses is my tool of record. But a tool gives you a number. RECORD tells you what to do about it. If your citation rate drops, RECORD shows which of the six layers is thin enough to cause it. If AI starts describing you by a strategy you dropped, RECORD treats that differently from a factual error, because the fix is different. <strong>A thermometer tells you there's a fever. You still need a diagnosis.</strong></p>
     </div>
   </details>
 
   <details class="faq-item">
     <summary><h3 class="faq-q">Is RECORD AMEC or IAB certified?</h3></summary>
     <div class="faq-answer">
-      <p>No. I'm not a member of either body, and RECORD isn't certified by them. The RECORD Scorecard is built on the AMEC Integrated Evaluation Framework and the Barcelona Principles 3.0, and its AI metrics line up with the AMEC GEO Principles and the IAB's AI-visibility standard. Aligned with, not certified by. That distinction matters to me, and it should matter to you too.</p>
+      <p>No. I'm not a member of either body, and RECORD isn't certified by them. The RECORD Scorecard is built on the AMEC Integrated Evaluation Framework and the Barcelona Principles 3.0, and its AI metrics line up with the AMEC GEO Principles and the IAB's AI-visibility standard. <strong>Aligned with, not certified by.</strong> That distinction matters to me, and it should matter to you too.</p>
     </div>
   </details>
 
