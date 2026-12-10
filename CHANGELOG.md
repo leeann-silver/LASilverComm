@@ -2,6 +2,15 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-10: Heading structure (index.html, record-framework.html, faq.html)
+
+**Why:** AI tools and skimmers read headings first. Several key items were styled like headings but not marked up as headings, so the pages read as flat structure.
+
+- FAQ: the 12 questions are now real subheads (h3). Grouped under three section heads: What RECORD is, How RECORD compares, Measurement (was two groups).
+- Framework page: each layer card is now a subhead that names the layer, e.g. "Record: Build the body of work." (layer name hidden visually, read by AI and screen readers), under a hidden section head "The six layers of the RECORD Framework." No visual change.
+- Homepage: the six RECORD layers in the wheel are now subheads; "What clients say" and About are now section heads. About label reads "About Leeann Silver."
+- Checked with before/after full-page screenshots; only the About label and FAQ grouping change visually.
+
 ## 2026-12-10: Earned media as a lasting asset (index.html)
 
 **Why:** New idea: earned media is an asset that keeps paying off, not a one-week news moment, and measurement needs to catch up.

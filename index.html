@@ -302,7 +302,7 @@ section { padding: 5rem 4rem; }
 .container { max-width: 1200px; margin: 0 auto; }
 .container-mid { max-width: 860px; margin: 0 auto; }
 .container-narrow { max-width: 640px; margin: 0 auto; }
-.section-label { font-family: var(--sans); font-size: .7rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--persimmon); padding-bottom: 1rem; border-bottom: 1px solid var(--hair); margin-bottom: 2.5rem; display: block; }
+.section-label { margin-top: 0; font-family: var(--sans); font-size: .7rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--persimmon); padding-bottom: 1rem; border-bottom: 1px solid var(--hair); margin-bottom: 2.5rem; display: block; }
 .gold-tag { font-size: .7rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--persimmon); display: block; margin-bottom: 1rem; }
 
 #short-version { border-bottom: 1px solid var(--hair); }
@@ -542,7 +542,7 @@ footer { text-align: center; padding: 2.5rem 1.5rem 2rem; }
 </section>
 <section id="proof" style="border-bottom:1px solid var(--hair);">
 <div class="container">
-<span class="section-label">What clients say</span>
+<h2 class="section-label">What clients say</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;margin-top:28px;">
 <blockquote style="margin:0;"><p style="font-family:var(--serif);font-size:clamp(1.1rem,1.8vw,1.35rem);font-style:italic;color:var(--navy);line-height:1.55;margin-bottom:18px;text-wrap:pretty;">&ldquo;My work no longer says &lsquo;call me because I sell houses.&rsquo; It says &lsquo;trust me to help you understand the market.&rsquo;&rdquo;</p><cite style="font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--persimmon);font-style:normal;">Kim Harizman, KMS Team at Compass</cite></blockquote>
 <blockquote style="margin:0;"><p style="font-family:var(--serif);font-size:clamp(1.1rem,1.8vw,1.35rem);font-style:italic;color:var(--navy);line-height:1.55;margin-bottom:18px;text-wrap:pretty;">&ldquo;Now when someone sees my website, I feel like they get a sense of what it&rsquo;s like to work with me, before we&rsquo;ve even met.&rdquo;</p><cite style="font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--persimmon);font-style:normal;">Philip Pelkington, Philip Pelkington Vocal Studios</cite></blockquote>
@@ -565,12 +565,12 @@ footer { text-align: center; padding: 2.5rem 1.5rem 2rem; }
 <h2 class="how">Six layers. Six behaviors. <em>One record.</em></h2>
 <div class="rec-wheel">
 <svg class="rec-wheel-lines" viewBox="0 0 760 800" aria-hidden="true" focusable="false"><circle cx="380" cy="400" r="270" class="ring"/><g class="spokes"><line x1="380" y1="304" x2="380" y2="168"/><line x1="463" y1="352" x2="581" y2="284"/><line x1="463" y1="448" x2="581" y2="516"/><line x1="380" y1="496" x2="380" y2="632"/><line x1="297" y1="448" x2="179" y2="516"/><line x1="297" y1="352" x2="179" y2="284"/></g></svg>
-<div class="rec-row" style="--x:380px;--y:130px"><div class="rec-letter" aria-hidden="true">R</div><div><div class="rec-word">Record<span class="sr-only">:</span> <span class="rec-verb">what you publish</span></div><p class="rec-desc">Build the body of work.</p></div></div>
-<div class="rec-row" style="--x:614px;--y:265px"><div class="rec-letter" aria-hidden="true">E</div><div><div class="rec-word">Expertise<span class="sr-only">:</span> <span class="rec-verb">what you think</span></div><p class="rec-desc">Have something worth citing.</p></div></div>
-<div class="rec-row" style="--x:614px;--y:535px"><div class="rec-letter" aria-hidden="true">C</div><div><div class="rec-word">Corroboration<span class="sr-only">:</span> <span class="rec-verb">what others confirm</span></div><p class="rec-desc">Let others prove it.</p></div></div>
-<div class="rec-row" style="--x:380px;--y:670px"><div class="rec-letter" aria-hidden="true">O</div><div><div class="rec-word">Owned<span class="sr-only">:</span> <span class="rec-verb">what you own</span></div><p class="rec-desc">Give people a source to reference.</p></div></div>
-<div class="rec-row" style="--x:146px;--y:535px"><div class="rec-letter" aria-hidden="true">R</div><div><div class="rec-word">Recognition<span class="sr-only">:</span> <span class="rec-verb">what you earn</span></div><p class="rec-desc">Earn recognition beyond your own channels.</p></div></div>
-<div class="rec-row" style="--x:146px;--y:265px"><div class="rec-letter" aria-hidden="true">D</div><div><div class="rec-word">Documentation<span class="sr-only">:</span> <span class="rec-verb">how you structure it</span></div><p class="rec-desc">Make the evidence clear and findable.</p></div></div>
+<div class="rec-row" style="--x:380px;--y:130px"><div class="rec-letter" aria-hidden="true">R</div><div><h3 class="rec-word">Record<span class="sr-only">:</span> <span class="rec-verb">what you publish</span></h3><p class="rec-desc">Build the body of work.</p></div></div>
+<div class="rec-row" style="--x:614px;--y:265px"><div class="rec-letter" aria-hidden="true">E</div><div><h3 class="rec-word">Expertise<span class="sr-only">:</span> <span class="rec-verb">what you think</span></h3><p class="rec-desc">Have something worth citing.</p></div></div>
+<div class="rec-row" style="--x:614px;--y:535px"><div class="rec-letter" aria-hidden="true">C</div><div><h3 class="rec-word">Corroboration<span class="sr-only">:</span> <span class="rec-verb">what others confirm</span></h3><p class="rec-desc">Let others prove it.</p></div></div>
+<div class="rec-row" style="--x:380px;--y:670px"><div class="rec-letter" aria-hidden="true">O</div><div><h3 class="rec-word">Owned<span class="sr-only">:</span> <span class="rec-verb">what you own</span></h3><p class="rec-desc">Give people a source to reference.</p></div></div>
+<div class="rec-row" style="--x:146px;--y:535px"><div class="rec-letter" aria-hidden="true">R</div><div><h3 class="rec-word">Recognition<span class="sr-only">:</span> <span class="rec-verb">what you earn</span></h3><p class="rec-desc">Earn recognition beyond your own channels.</p></div></div>
+<div class="rec-row" style="--x:146px;--y:265px"><div class="rec-letter" aria-hidden="true">D</div><div><h3 class="rec-word">Documentation<span class="sr-only">:</span> <span class="rec-verb">how you structure it</span></h3><p class="rec-desc">Make the evidence clear and findable.</p></div></div>
 <div class="rec-hub"><span class="rec-hub-k">Six Layers</span><span class="rec-hub-t">One Record</span></div>
 </div>
 <div class="how-intro">
@@ -603,7 +603,7 @@ footer { text-align: center; padding: 2.5rem 1.5rem 2rem; }
 </section>
 <section id="about">
 <div class="container">
-<span class="section-label">About</span>
+<h2 class="section-label">About Leeann Silver</h2>
 <div class="about-grid">
 <div class="about-photo-wrap">
 <picture>
