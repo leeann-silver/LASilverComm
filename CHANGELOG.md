@@ -2,6 +2,15 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-10: Earned media as a lasting asset (index.html)
+
+**Why:** New idea: earned media is an asset that keeps paying off, not a one-week news moment, and measurement needs to catch up.
+
+- The Record section: paragraph now opens "A good story used to have a one-week shelf life. Now it's an asset." Closing line changed to "Coverage is no longer the finish line. It's the foundation." (replaces "That evidence is your record. My job is to build it.").
+- FAQ, "How do you measure the record?": now opens with "Most PR reports count coverage the week it runs. I keep counting, because a story can do its best work a year later." FAQ structured data updated to match.
+- Build the Record card: closing line now "Every placement keeps working long after the month it runs."
+- Checked with screenshots at 1440 pixels wide.
+
 ## 2026-12-09: Hero refresh and menu fix (index.html)
 
 **Why:** The hero felt flat, and PR wasn't named, so it read like an SEO or GEO firm. The top menu also wrapped onto two lines at laptop widths after the text-size bump.
