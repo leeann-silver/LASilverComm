@@ -2,6 +2,13 @@
 
 A running record of changes to lasilvercommunications.com: what changed, where and why. Newest first.
 
+## 2026-12-10: Monitoring tools framed as partners (faq.html)
+
+**Why:** Leeann uses AI monitoring tools; the copy shouldn't read as a knock on them.
+
+- Comparison table: PESO Model moved to the last row. AI monitoring tools row now reads "Software that tracks what AI says about you. I use one." / "What is AI saying about you right now?" / "A clear, ongoing read on where and how you show up."
+- Monitoring-tool FAQ answer: bold moved to "They're useful, and I use one: Spyglasses is my tool of record." Thermometer line now plain. "But a tool gives you a number" changed to "A tool gives you the reading." FAQ structured data updated to match.
+
 ## 2026-12-10: Question subheads, comparison table, bold key phrases (index.html, faq.html)
 
 **Why:** AI tools and skimmers read headings and bold text first. Questions give AI a plain hook to match what people ask; tables and bold phrases are easy to pull from.
